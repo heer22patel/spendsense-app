@@ -41,7 +41,7 @@ st.markdown("""
         /* Targets images in the main content area only */
         .block-container div[data-testid="stImage"] img {
             display: block !important;
-            margin-left: 50px !important; /* Specific alignment for 50:50 layout */
+            margin-left: auto !important; /* Specific alignment for 50:50 layout */
             margin-right: auto !important;
             width: 470px !important;
             height: auto !important;
